@@ -9,29 +9,29 @@
 
         //User can Create multiple projects
 
-        public ICollection<Project> Projects { get; set; } = new List<Project>();
+        public ICollection<Project> ? Projects { get; set; }
 
 
         //ProjectMember Relation
 
-        public ICollection<ProjectMember> ProjectMembers { get;
-            set;
-        } = new List<ProjectMember>();
+        public ICollection<ProjectMember> ? ProjectMembers { get;set;}
 
         //User can Create multiple TaskItems
 
-        public ICollection<TaskItem> TaskItems { get; set; } = new List<TaskItem>();
+        public ICollection<TaskItem> ? TaskItems { get; set; }
 
 
         //Task Assignmnet Relation
 
-        public ICollection<TaskAssignment> TaskAssignment
-        { get; set;} = new List<TaskAssignment>();
+        public ICollection<TaskAssignment> ? TaskAssignments { get; set;}
 
 
         //Comments
 
-        public ICollection<Comment> Comments { get; set; } = new List<Comment>();
+        public ICollection<Comment> ? Comments { get; set; }
+
+        // userroles
+        public ICollection<UserRole> ? UserRoles { get; set; }
 
     }
 }
