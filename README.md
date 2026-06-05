@@ -1,4 +1,4 @@
-# Configuring EFCOORE:
+# Configuring EFCORE:
 1. Install required Packages
 2. making Changes in appsettings.json file
     
