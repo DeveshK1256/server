@@ -10,17 +10,19 @@
         public string Status { get; set; } = string.Empty;
 
         //Ownership
-        public int CreatorID { get; set; }
-        public User Creator { get; set; } = new User();
+        public int CreatorId { get; set; }
+        public User? Creator { get; set; }
 
         // Project Relation
 
-        public int ProjectID { get; set; }
-        public Project Project { get; set; } = new Project();
+        public int ProjectId { get; set; }
+        public Project? Project { get; set; }
 
         //Task Assignmnet Relation
 
-        public ICollection<TaskAssignment> TaskAssignment
-        { get; set; } = new List<TaskAssignment>();
+        public ICollection<TaskAssignment>? TaskAssignments{ get; set; }
+
+        public ICollection<Comment>? Comments
+        { get; set; }
     }
 }

@@ -8,14 +8,14 @@
 
         //OwnerShip
         public int CreatorId { get; set; }
-        public User Creator { get; set; } = new User();
+        public User? Creator { get; set; }
 
 
         //TAsks
-        public ICollection<TaskItem> TaskItems { get; set; } = new List<TaskItem>();
+        public ICollection<TaskItem> ? TaskItems { get; set; }
 
         //Project Members Relation
-        public ICollection<ProjectMember> ProjectMembers { get; set; } = new List<ProjectMember>();
+        public ICollection<ProjectMember> ? ProjectMembers { get; set; }
         
         
 
